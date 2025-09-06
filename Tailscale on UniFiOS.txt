@@ -1,0 +1,12 @@
+	1. echo 'deb [trusted=yes] https://archive.debian.org/debian bullseye-backports main' > /etc/apt/sources.list.d/backports.list
+
+	2. sed -i '/bullseye-backports/d' /etc/apt/sources.list
+
+	3. apt-get update
+
+	4. curl -sSLq https://raw.githubusercontent.com/SierraSoftworks/tailscale-udm/main/install.sh | sh
+
+	
+	5. tailscale up \
+	  --advertise-routes=10.0.0.0/24 \
+  --advertise-exit-node \
